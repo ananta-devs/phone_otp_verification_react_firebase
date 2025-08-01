@@ -72,9 +72,3 @@ Contributions are what make the open source community such an amazing place to l
 ## License
 
 Distributed under the MIT License. See `LICENSE` for more information. (Note: A `LICENSE` file is not included in this project. You may want to create one.)
-
-## Contact
-
-Your Name/Organization - [Your Email/Website]
-
-Project Link: [https://github.com/ananta-devs/phone_otp_verification_react_firebase](https://github.com/ananta-devs/phone_otp_verification_react_firebase)
